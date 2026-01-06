@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.input input,button{
+    font-size: 20px;
+    padding: 10px 20px;
+}
+.input button{
+    cursor: pointer;
+    background-color: hsl(120, 75%, 46%);
+    color: white;
+    font-weight: bold;
+    margin-left: 6px;
+    border: none;
+}
+
+.card {
+    background: linear-gradient(180deg, hsl(210, 100%, 75%), hsl(40,100%, 75%));
+    box-shadow: 4px 4px 8px rgb(97, 93, 93);
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    margin: 0 auto;
+    display:none ;
+}
+
+.card h1{
+    font-size: 30px;
+}
+
+
+.card p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
